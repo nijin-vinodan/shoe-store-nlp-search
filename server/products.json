@@ -1,0 +1,1662 @@
+[
+  {
+    "_id": "1",
+    "name": "Reebok Old Skool Retro",
+    "brand": "Reebok",
+    "price": 182,
+    "sizes": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Premium materials for a luxurious feel. Perfect for skateboarding. Color: Blue.",
+    "category": "Walking"
+  },
+  {
+    "_id": "2",
+    "name": "Vans RS-X Elite",
+    "brand": "Vans",
+    "price": 182,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.vans.com/is/image/Vans/VN000D3HY28-HERO?$583x583$",
+    "description": "Built for performance and comfort. Perfect for lifestyle. Color: Yellow.",
+    "category": "Walking"
+  },
+  {
+    "_id": "3",
+    "name": "Puma Speedcross Vibe",
+    "brand": "Puma",
+    "price": 224,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Classic style for everyday wear. Perfect for hiking. Color: Purple.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "4",
+    "name": "Converse Old Skool Vibe",
+    "brand": "Converse",
+    "price": 61,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Iconic design with modern updates. Perfect for training. Color: Green.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "5",
+    "name": "New Balance Old Skool Nitro",
+    "brand": "New Balance",
+    "price": 76,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Classic style for everyday wear. Perfect for running. Color: Multicolor.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "6",
+    "name": "Under Armour Speedcross Nitro",
+    "brand": "Under Armour",
+    "price": 80,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Lightweight design for speed. Perfect for running. Color: Purple.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "7",
+    "name": "Converse Curry Vibe",
+    "brand": "Converse",
+    "price": 112,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Engineered for maximum support and stability. Perfect for lifestyle. Color: Blue.",
+    "category": "Walking"
+  },
+  {
+    "_id": "8",
+    "name": "Under Armour Club C Retro",
+    "brand": "Under Armour",
+    "price": 155,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Breathable mesh upper keeps you cool. Perfect for basketball. Color: Red.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "9",
+    "name": "Puma Chuck Taylor Pro",
+    "brand": "Puma",
+    "price": 76,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Durable construction for any terrain. Perfect for training. Color: Blue.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "10",
+    "name": "Reebok Old Skool Classic",
+    "brand": "Reebok",
+    "price": 179,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Classic style for everyday wear. Perfect for hiking. Color: White.",
+    "category": "Walking"
+  },
+  {
+    "_id": "11",
+    "name": "Converse Curry Zoom",
+    "brand": "Converse",
+    "price": 109,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Timeless silhouette that never goes out of style. Perfect for running. Color: Purple.",
+    "category": "Walking"
+  },
+  {
+    "_id": "12",
+    "name": "Under Armour Club C Sport",
+    "brand": "Under Armour",
+    "price": 130,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Classic style for everyday wear. Perfect for hiking. Color: Green.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "13",
+    "name": "Puma Old Skool Sport",
+    "brand": "Puma",
+    "price": 206,
+    "sizes": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Iconic design with modern updates. Perfect for skateboarding. Color: White.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "14",
+    "name": "Puma Air Max Pro",
+    "brand": "Puma",
+    "price": 75,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Timeless silhouette that never goes out of style. Perfect for hiking. Color: Black.",
+    "category": "Walking"
+  },
+  {
+    "_id": "15",
+    "name": "Vans Chuck Taylor Pro",
+    "brand": "Vans",
+    "price": 63,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.vans.com/is/image/Vans/VN000D3HY28-HERO?$583x583$",
+    "description": "Premium materials for a luxurious feel. Perfect for basketball. Color: Red.",
+    "category": "Running"
+  },
+  {
+    "_id": "16",
+    "name": "Asics RS-X Nitro",
+    "brand": "Asics",
+    "price": 179,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://images.asics.com/is/image/asics/1011B548_002_SR_RT_GLB?$sfcc-product$",
+    "description": "Durable construction for any terrain. Perfect for hiking. Color: Yellow.",
+    "category": "Walking"
+  },
+  {
+    "_id": "17",
+    "name": "New Balance Old Skool Vibe",
+    "brand": "New Balance",
+    "price": 186,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Classic style for everyday wear. Perfect for skateboarding. Color: Yellow.",
+    "category": "Walking"
+  },
+  {
+    "_id": "18",
+    "name": "Salomon 574 Elite",
+    "brand": "Salomon",
+    "price": 92,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Engineered for maximum support and stability. Perfect for running. Color: Red.",
+    "category": "Running"
+  },
+  {
+    "_id": "19",
+    "name": "Converse RS-X Classic",
+    "brand": "Converse",
+    "price": 184,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Classic style for everyday wear. Perfect for training. Color: Orange.",
+    "category": "Running"
+  },
+  {
+    "_id": "20",
+    "name": "Puma Speedcross Classic",
+    "brand": "Puma",
+    "price": 113,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Breathable mesh upper keeps you cool. Perfect for training. Color: Grey.",
+    "category": "Walking"
+  },
+  {
+    "_id": "21",
+    "name": "Adidas Ultraboost Zoom",
+    "brand": "Adidas",
+    "price": 244,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/2d9f6479707248168270af9500ea1e66_9366/Ultraboost_Light_Running_Shoes_Black_HQ6339_01_standard.jpg",
+    "description": "Classic style for everyday wear. Perfect for lifestyle. Color: Orange.",
+    "category": "Running"
+  },
+  {
+    "_id": "22",
+    "name": "Salomon Old Skool Nitro",
+    "brand": "Salomon",
+    "price": 234,
+    "sizes": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Breathable mesh upper keeps you cool. Perfect for lifestyle. Color: Multicolor.",
+    "category": "Running"
+  },
+  {
+    "_id": "23",
+    "name": "Asics Chuck Taylor Prime",
+    "brand": "Asics",
+    "price": 227,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.asics.com/is/image/asics/1011B548_002_SR_RT_GLB?$sfcc-product$",
+    "description": "Engineered for maximum support and stability. Perfect for training. Color: Purple.",
+    "category": "Running"
+  },
+  {
+    "_id": "24",
+    "name": "Reebok Chuck Taylor Nitro",
+    "brand": "Reebok",
+    "price": 241,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Built for performance and comfort. Perfect for lifestyle. Color: Yellow.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "25",
+    "name": "Under Armour 574 Lite",
+    "brand": "Under Armour",
+    "price": 65,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Lightweight design for speed. Perfect for running. Color: Grey.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "26",
+    "name": "Converse Old Skool Lite",
+    "brand": "Converse",
+    "price": 166,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Timeless silhouette that never goes out of style. Perfect for basketball. Color: White.",
+    "category": "Walking"
+  },
+  {
+    "_id": "27",
+    "name": "Under Armour Air Max Zoom",
+    "brand": "Under Armour",
+    "price": 184,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Engineered for maximum support and stability. Perfect for hiking. Color: Grey.",
+    "category": "Walking"
+  },
+  {
+    "_id": "28",
+    "name": "Salomon Club C Vibe",
+    "brand": "Salomon",
+    "price": 108,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Breathable mesh upper keeps you cool. Perfect for lifestyle. Color: Blue.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "29",
+    "name": "Adidas Club C Nitro",
+    "brand": "Adidas",
+    "price": 137,
+    "sizes": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/2d9f6479707248168270af9500ea1e66_9366/Ultraboost_Light_Running_Shoes_Black_HQ6339_01_standard.jpg",
+    "description": "Durable construction for any terrain. Perfect for basketball. Color: White.",
+    "category": "Running"
+  },
+  {
+    "_id": "30",
+    "name": "Nike Ultraboost Retro",
+    "brand": "Nike",
+    "price": 173,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/wzitsrb4oucx9xlrr7bf/air-max-90-mens-shoes-6n3vKB.png",
+    "description": "Durable construction for any terrain. Perfect for skateboarding. Color: Green.",
+    "category": "Running"
+  },
+  {
+    "_id": "31",
+    "name": "New Balance Curry Pro",
+    "brand": "New Balance",
+    "price": 117,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Premium materials for a luxurious feel. Perfect for skateboarding. Color: Black.",
+    "category": "Walking"
+  },
+  {
+    "_id": "32",
+    "name": "Salomon Club C Nitro",
+    "brand": "Salomon",
+    "price": 221,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Classic style for everyday wear. Perfect for basketball. Color: Grey.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "33",
+    "name": "Reebok Speedcross Vibe",
+    "brand": "Reebok",
+    "price": 65,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Lightweight design for speed. Perfect for training. Color: White.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "34",
+    "name": "Nike RS-X Sport",
+    "brand": "Nike",
+    "price": 248,
+    "sizes": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/wzitsrb4oucx9xlrr7bf/air-max-90-mens-shoes-6n3vKB.png",
+    "description": "Built for performance and comfort. Perfect for hiking. Color: Black.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "35",
+    "name": "New Balance Club C Pro",
+    "brand": "New Balance",
+    "price": 238,
+    "sizes": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Engineered for maximum support and stability. Perfect for skateboarding. Color: Orange.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "36",
+    "name": "Asics Curry Vibe",
+    "brand": "Asics",
+    "price": 165,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.asics.com/is/image/asics/1011B548_002_SR_RT_GLB?$sfcc-product$",
+    "description": "Lightweight design for speed. Perfect for basketball. Color: Yellow.",
+    "category": "Walking"
+  },
+  {
+    "_id": "37",
+    "name": "Salomon RS-X Vibe",
+    "brand": "Salomon",
+    "price": 146,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Engineered for maximum support and stability. Perfect for hiking. Color: Purple.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "38",
+    "name": "Reebok 574 Retro",
+    "brand": "Reebok",
+    "price": 109,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Iconic design with modern updates. Perfect for hiking. Color: Black.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "39",
+    "name": "Salomon Curry Lite",
+    "brand": "Salomon",
+    "price": 132,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Built for performance and comfort. Perfect for running. Color: Purple.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "40",
+    "name": "Salomon RS-X Vibe",
+    "brand": "Salomon",
+    "price": 151,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Breathable mesh upper keeps you cool. Perfect for running. Color: Purple.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "41",
+    "name": "Salomon Club C Retro",
+    "brand": "Salomon",
+    "price": 141,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Lightweight design for speed. Perfect for basketball. Color: Green.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "42",
+    "name": "Salomon Air Max Elite",
+    "brand": "Salomon",
+    "price": 116,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Classic style for everyday wear. Perfect for hiking. Color: Purple.",
+    "category": "Running"
+  },
+  {
+    "_id": "43",
+    "name": "Nike 574 Pro",
+    "brand": "Nike",
+    "price": 233,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/wzitsrb4oucx9xlrr7bf/air-max-90-mens-shoes-6n3vKB.png",
+    "description": "Engineered for maximum support and stability. Perfect for hiking. Color: Multicolor.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "44",
+    "name": "Converse Club C Pro",
+    "brand": "Converse",
+    "price": 123,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Lightweight design for speed. Perfect for training. Color: Yellow.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "45",
+    "name": "Under Armour Gel-Kayano Nitro",
+    "brand": "Under Armour",
+    "price": 97,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Built for performance and comfort. Perfect for skateboarding. Color: Orange.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "46",
+    "name": "Asics Gel-Kayano Zoom",
+    "brand": "Asics",
+    "price": 189,
+    "sizes": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.asics.com/is/image/asics/1011B548_002_SR_RT_GLB?$sfcc-product$",
+    "description": "Timeless silhouette that never goes out of style. Perfect for lifestyle. Color: Multicolor.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "47",
+    "name": "Reebok Chuck Taylor Retro",
+    "brand": "Reebok",
+    "price": 62,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Responsive cushioning for energy return. Perfect for training. Color: Yellow.",
+    "category": "Walking"
+  },
+  {
+    "_id": "48",
+    "name": "Adidas Chuck Taylor Retro",
+    "brand": "Adidas",
+    "price": 189,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/2d9f6479707248168270af9500ea1e66_9366/Ultraboost_Light_Running_Shoes_Black_HQ6339_01_standard.jpg",
+    "description": "Breathable mesh upper keeps you cool. Perfect for training. Color: Grey.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "49",
+    "name": "Under Armour Old Skool Zoom",
+    "brand": "Under Armour",
+    "price": 175,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Classic style for everyday wear. Perfect for running. Color: Red.",
+    "category": "Walking"
+  },
+  {
+    "_id": "50",
+    "name": "Under Armour Old Skool Nitro",
+    "brand": "Under Armour",
+    "price": 115,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Responsive cushioning for energy return. Perfect for basketball. Color: Blue.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "51",
+    "name": "Asics Old Skool Pro",
+    "brand": "Asics",
+    "price": 76,
+    "sizes": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.asics.com/is/image/asics/1011B548_002_SR_RT_GLB?$sfcc-product$",
+    "description": "Built for performance and comfort. Perfect for skateboarding. Color: Blue.",
+    "category": "Running"
+  },
+  {
+    "_id": "52",
+    "name": "Converse Ultraboost Prime",
+    "brand": "Converse",
+    "price": 215,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Built for performance and comfort. Perfect for basketball. Color: Orange.",
+    "category": "Running"
+  },
+  {
+    "_id": "53",
+    "name": "Puma 574 Retro",
+    "brand": "Puma",
+    "price": 199,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Breathable mesh upper keeps you cool. Perfect for running. Color: Blue.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "54",
+    "name": "Converse RS-X Elite",
+    "brand": "Converse",
+    "price": 150,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Engineered for maximum support and stability. Perfect for skateboarding. Color: Blue.",
+    "category": "Walking"
+  },
+  {
+    "_id": "55",
+    "name": "Vans Curry Nitro",
+    "brand": "Vans",
+    "price": 153,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.vans.com/is/image/Vans/VN000D3HY28-HERO?$583x583$",
+    "description": "Timeless silhouette that never goes out of style. Perfect for training. Color: Orange.",
+    "category": "Running"
+  },
+  {
+    "_id": "56",
+    "name": "Converse Club C Sport",
+    "brand": "Converse",
+    "price": 103,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Built for performance and comfort. Perfect for skateboarding. Color: Grey.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "57",
+    "name": "Asics Curry Vibe",
+    "brand": "Asics",
+    "price": 89,
+    "sizes": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.asics.com/is/image/asics/1011B548_002_SR_RT_GLB?$sfcc-product$",
+    "description": "Lightweight design for speed. Perfect for training. Color: Blue.",
+    "category": "Walking"
+  },
+  {
+    "_id": "58",
+    "name": "Salomon Curry Nitro",
+    "brand": "Salomon",
+    "price": 68,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Iconic design with modern updates. Perfect for hiking. Color: Grey.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "59",
+    "name": "New Balance Air Max Nitro",
+    "brand": "New Balance",
+    "price": 112,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Iconic design with modern updates. Perfect for lifestyle. Color: White.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "60",
+    "name": "Under Armour 574 Elite",
+    "brand": "Under Armour",
+    "price": 150,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Timeless silhouette that never goes out of style. Perfect for hiking. Color: Black.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "61",
+    "name": "Adidas RS-X Pro",
+    "brand": "Adidas",
+    "price": 188,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/2d9f6479707248168270af9500ea1e66_9366/Ultraboost_Light_Running_Shoes_Black_HQ6339_01_standard.jpg",
+    "description": "Premium materials for a luxurious feel. Perfect for lifestyle. Color: Green.",
+    "category": "Running"
+  },
+  {
+    "_id": "62",
+    "name": "New Balance Ultraboost Lite",
+    "brand": "New Balance",
+    "price": 195,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Premium materials for a luxurious feel. Perfect for hiking. Color: White.",
+    "category": "Running"
+  },
+  {
+    "_id": "63",
+    "name": "New Balance Ultraboost Classic",
+    "brand": "New Balance",
+    "price": 100,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Engineered for maximum support and stability. Perfect for training. Color: Red.",
+    "category": "Walking"
+  },
+  {
+    "_id": "64",
+    "name": "Puma Speedcross Prime",
+    "brand": "Puma",
+    "price": 232,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Durable construction for any terrain. Perfect for skateboarding. Color: Grey.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "65",
+    "name": "Reebok Club C Pro",
+    "brand": "Reebok",
+    "price": 197,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Responsive cushioning for energy return. Perfect for running. Color: Grey.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "66",
+    "name": "New Balance Speedcross Retro",
+    "brand": "New Balance",
+    "price": 71,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Timeless silhouette that never goes out of style. Perfect for running. Color: Grey.",
+    "category": "Running"
+  },
+  {
+    "_id": "67",
+    "name": "Reebok Speedcross Retro",
+    "brand": "Reebok",
+    "price": 200,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Engineered for maximum support and stability. Perfect for training. Color: Purple.",
+    "category": "Running"
+  },
+  {
+    "_id": "68",
+    "name": "New Balance Gel-Kayano Elite",
+    "brand": "New Balance",
+    "price": 215,
+    "sizes": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Built for performance and comfort. Perfect for lifestyle. Color: Multicolor.",
+    "category": "Running"
+  },
+  {
+    "_id": "69",
+    "name": "Puma 574 Vibe",
+    "brand": "Puma",
+    "price": 69,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Durable construction for any terrain. Perfect for hiking. Color: Grey.",
+    "category": "Running"
+  },
+  {
+    "_id": "70",
+    "name": "Under Armour Curry Retro",
+    "brand": "Under Armour",
+    "price": 118,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Built for performance and comfort. Perfect for training. Color: Yellow.",
+    "category": "Walking"
+  },
+  {
+    "_id": "71",
+    "name": "Nike Ultraboost Vibe",
+    "brand": "Nike",
+    "price": 146,
+    "sizes": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "imageUrl": "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/wzitsrb4oucx9xlrr7bf/air-max-90-mens-shoes-6n3vKB.png",
+    "description": "Lightweight design for speed. Perfect for lifestyle. Color: Blue.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "72",
+    "name": "Adidas Air Max Lite",
+    "brand": "Adidas",
+    "price": 74,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/2d9f6479707248168270af9500ea1e66_9366/Ultraboost_Light_Running_Shoes_Black_HQ6339_01_standard.jpg",
+    "description": "Premium materials for a luxurious feel. Perfect for lifestyle. Color: Black.",
+    "category": "Running"
+  },
+  {
+    "_id": "73",
+    "name": "New Balance Speedcross Elite",
+    "brand": "New Balance",
+    "price": 147,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Durable construction for any terrain. Perfect for hiking. Color: Green.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "74",
+    "name": "Salomon Chuck Taylor Zoom",
+    "brand": "Salomon",
+    "price": 121,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Iconic design with modern updates. Perfect for hiking. Color: Orange.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "75",
+    "name": "Under Armour Ultraboost Retro",
+    "brand": "Under Armour",
+    "price": 76,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Responsive cushioning for energy return. Perfect for skateboarding. Color: Green.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "76",
+    "name": "Vans Gel-Kayano Elite",
+    "brand": "Vans",
+    "price": 106,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.vans.com/is/image/Vans/VN000D3HY28-HERO?$583x583$",
+    "description": "Responsive cushioning for energy return. Perfect for lifestyle. Color: Orange.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "77",
+    "name": "Under Armour Gel-Kayano Sport",
+    "brand": "Under Armour",
+    "price": 201,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Durable construction for any terrain. Perfect for hiking. Color: Blue.",
+    "category": "Running"
+  },
+  {
+    "_id": "78",
+    "name": "Converse Ultraboost Zoom",
+    "brand": "Converse",
+    "price": 121,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Durable construction for any terrain. Perfect for lifestyle. Color: Blue.",
+    "category": "Running"
+  },
+  {
+    "_id": "79",
+    "name": "Vans Chuck Taylor Sport",
+    "brand": "Vans",
+    "price": 176,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.vans.com/is/image/Vans/VN000D3HY28-HERO?$583x583$",
+    "description": "Engineered for maximum support and stability. Perfect for training. Color: Yellow.",
+    "category": "Running"
+  },
+  {
+    "_id": "80",
+    "name": "Salomon Ultraboost Vibe",
+    "brand": "Salomon",
+    "price": 98,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Durable construction for any terrain. Perfect for training. Color: Purple.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "81",
+    "name": "Salomon Old Skool Retro",
+    "brand": "Salomon",
+    "price": 231,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Iconic design with modern updates. Perfect for hiking. Color: Blue.",
+    "category": "Running"
+  },
+  {
+    "_id": "82",
+    "name": "Adidas Ultraboost Sport",
+    "brand": "Adidas",
+    "price": 102,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "imageUrl": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/2d9f6479707248168270af9500ea1e66_9366/Ultraboost_Light_Running_Shoes_Black_HQ6339_01_standard.jpg",
+    "description": "Breathable mesh upper keeps you cool. Perfect for running. Color: Purple.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "83",
+    "name": "Vans Air Max Sport",
+    "brand": "Vans",
+    "price": 68,
+    "sizes": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "imageUrl": "https://images.vans.com/is/image/Vans/VN000D3HY28-HERO?$583x583$",
+    "description": "Iconic design with modern updates. Perfect for skateboarding. Color: Blue.",
+    "category": "Running"
+  },
+  {
+    "_id": "84",
+    "name": "Asics Air Max Pro",
+    "brand": "Asics",
+    "price": 248,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://images.asics.com/is/image/asics/1011B548_002_SR_RT_GLB?$sfcc-product$",
+    "description": "Durable construction for any terrain. Perfect for skateboarding. Color: Purple.",
+    "category": "Running"
+  },
+  {
+    "_id": "85",
+    "name": "Adidas Curry Prime",
+    "brand": "Adidas",
+    "price": 230,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/2d9f6479707248168270af9500ea1e66_9366/Ultraboost_Light_Running_Shoes_Black_HQ6339_01_standard.jpg",
+    "description": "Premium materials for a luxurious feel. Perfect for training. Color: Red.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "86",
+    "name": "Converse Curry Lite",
+    "brand": "Converse",
+    "price": 244,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Built for performance and comfort. Perfect for basketball. Color: Grey.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "87",
+    "name": "Vans Speedcross Sport",
+    "brand": "Vans",
+    "price": 197,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://images.vans.com/is/image/Vans/VN000D3HY28-HERO?$583x583$",
+    "description": "Lightweight design for speed. Perfect for basketball. Color: Blue.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "88",
+    "name": "New Balance Curry Lite",
+    "brand": "New Balance",
+    "price": 86,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Lightweight design for speed. Perfect for hiking. Color: Yellow.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "89",
+    "name": "New Balance Gel-Kayano Nitro",
+    "brand": "New Balance",
+    "price": 233,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Lightweight design for speed. Perfect for training. Color: White.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "90",
+    "name": "Puma Air Max Classic",
+    "brand": "Puma",
+    "price": 180,
+    "sizes": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390717/01/sv01/fnd/IND/fmt/png/RS-X-Efekt-Arch-Remix-Sneakers",
+    "description": "Timeless silhouette that never goes out of style. Perfect for running. Color: Yellow.",
+    "category": "Running"
+  },
+  {
+    "_id": "91",
+    "name": "Converse Old Skool Lite",
+    "brand": "Converse",
+    "price": 119,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw7695029e/images/a_08/M9160_A_08X1.jpg?sw=406",
+    "description": "Engineered for maximum support and stability. Perfect for hiking. Color: Grey.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "92",
+    "name": "Under Armour Air Max Nitro",
+    "brand": "Under Armour",
+    "price": 187,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Premium materials for a luxurious feel. Perfect for running. Color: Grey.",
+    "category": "Walking"
+  },
+  {
+    "_id": "93",
+    "name": "Vans Old Skool Vibe",
+    "brand": "Vans",
+    "price": 181,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://images.vans.com/is/image/Vans/VN000D3HY28-HERO?$583x583$",
+    "description": "Responsive cushioning for energy return. Perfect for hiking. Color: Multicolor.",
+    "category": "Running"
+  },
+  {
+    "_id": "94",
+    "name": "Reebok Old Skool Pro",
+    "brand": "Reebok",
+    "price": 126,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://images.reebok.eu/reebok-club-c-85-vintage_19729447_45362551_2048.jpg?c=1",
+    "description": "Iconic design with modern updates. Perfect for lifestyle. Color: White.",
+    "category": "Jogging"
+  },
+  {
+    "_id": "95",
+    "name": "Adidas Old Skool Nitro",
+    "brand": "Adidas",
+    "price": 132,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/2d9f6479707248168270af9500ea1e66_9366/Ultraboost_Light_Running_Shoes_Black_HQ6339_01_standard.jpg",
+    "description": "Timeless silhouette that never goes out of style. Perfect for running. Color: Multicolor.",
+    "category": "Running"
+  },
+  {
+    "_id": "96",
+    "name": "Under Armour Speedcross Sport",
+    "brand": "Under Armour",
+    "price": 144,
+    "sizes": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "imageUrl": "https://underarmour.scene7.com/is/image/Underarmour/3024723-001_DEFAULT?rp=standard-0pad|pdpMainDesktop&scl=1&fmt=jpg&qlt=85",
+    "description": "Premium materials for a luxurious feel. Perfect for training. Color: White.",
+    "category": "Running"
+  },
+  {
+    "_id": "97",
+    "name": "New Balance RS-X Sport",
+    "brand": "New Balance",
+    "price": 126,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Breathable mesh upper keeps you cool. Perfect for running. Color: Black.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "98",
+    "name": "New Balance Speedcross Elite",
+    "brand": "New Balance",
+    "price": 102,
+    "sizes": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "imageUrl": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$",
+    "description": "Responsive cushioning for energy return. Perfect for basketball. Color: Black.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "99",
+    "name": "Asics Chuck Taylor Elite",
+    "brand": "Asics",
+    "price": 196,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "imageUrl": "https://images.asics.com/is/image/asics/1011B548_002_SR_RT_GLB?$sfcc-product$",
+    "description": "Engineered for maximum support and stability. Perfect for lifestyle. Color: Black.",
+    "category": "Hiking"
+  },
+  {
+    "_id": "100",
+    "name": "Salomon Curry Classic",
+    "brand": "Salomon",
+    "price": 115,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "imageUrl": "https://www.salomon.com/on/demandware.static/-/Sites-salomon-master-catalog/default/dw0c4c3b6f/images/variations/L41449300/F_L41449300_Speedcross_5_Gore-Tex_Black_Black_Phantom_0.jpg",
+    "description": "Premium materials for a luxurious feel. Perfect for hiking. Color: White.",
+    "category": "Running"
+  }
+]
